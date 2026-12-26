@@ -40,7 +40,7 @@
 
 <header>
   <h1>Gizlilik Politikası — Magic Match</h1>
-  <div class="eff">Yürürlük tarihi: 17 Kasım 2026 · <span class="pkg">com.eyacore.magicmatch</span> · EYA Core</div>
+  <div class="eff">Yürürlük tarihi: 26 Aralık 2026 · <span class="pkg">com.eyacore.magicmatch</span> · EYA Core</div>
 </header>
 
 <p>Bu gizlilik politikası, <strong>EYA Core</strong> tarafından geliştirilen ve yayınlanan <strong>Magic Match</strong> mobil oyunu (<span class="pkg">com.eyacore.magicmatch</span>) için geçerlidir. Uygulamanın hangi verileri topladığını, bunları nasıl kullandığını ve kimlerle paylaştığını, verilerinizin silinmesini nasıl talep edebileceğinizi açıklar.</p>
@@ -49,6 +49,7 @@
 <ul>
   <li>Oyunda <strong>ödüllü reklamlar</strong> vardır. Reklamları <strong>Unity Ads</strong> gösterir; reklamlar kişiselleştirilmez.</li>
   <li>Oyun ilerlemeniz, seçtiğiniz kullanıcı adı ve skorlarınız <strong>Firebase</strong>'de saklanır.</li>
+  <li>İsteyen oyuncu bir <strong>klana</strong> katılabilir. Klan üyeleri birbiriyle yazışabilir ve ürün alıp satabilir; yazdıklarınızı klandaki herkes görür.</li>
   <li>Giriş, liderlik tablosu ve başarımlar için <strong>Google Play Games Services</strong> kullanılır.</li>
   <li>Oyunun güncel sürümünde <strong>gerçek parayla satın alma yoktur</strong>.</li>
   <li>Verilerinizi satmayız.</li>
@@ -73,10 +74,13 @@
   <li><strong>Kullanıcı adı</strong> — oyunda seçtiğiniz takma ad. Oyun içi skor tablosunda, derbide ve pazar ilanlarında diğer oyunculara görünür. Gerçek adınızı kullanmamanızı öneririz.</li>
   <li><strong>Oyun ilerleme verisi</strong> — coinler, tamamlanan bölümler, yıldızlar, yüksek skorlar, açılan bölgeler ve binalar, çiftlik, dükkân ve ev dekorasyonu. Yeni bir cihazda ilerlemenizi geri yükleyebilmek için yedeklenir.</li>
   <li><strong>Skor, derbi ve pazar verisi</strong> — haftalık skorunuz, derbi puanınız, pazara koyduğunuz ilanlar (ürün, adet, altın fiyatı) ve yaptığınız satışlar.</li>
+  <li><strong>Klan ve sohbet verisi</strong> — klana katılmak isteğe bağlıdır. Bir klana katılırsanız kullanıcı adınız, çiftlik seviyeniz, katılma ve son görülme zamanınız klan üyelerine görünür. Klan sohbetine yazdığınız mesajlar ve klan pazarına koyduğunuz ürünler de yalnız klan üyelerine görünür. Bir klanın adı, arması, tanıtımı ve üye listesi klan arayan oyunculara görünür. Sohbette yalnız son 40 satır tutulur, eskileri kendiliğinden silinir; son üye ayrılınca klan bütün kayıtlarıyla silinir. Bir mesajı şikâyet ederseniz o mesaj, yazanın takma adı ve kimliğiyle birlikte bize gelir ve yalnız inceleme için kullanılır.</li>
   <li><strong>Cihaz veya diğer kimlikler</strong> — bulut kaydınızın anahtarı olarak bir cihaz kimliği, giriş yaptıysanız Google Play Games oyuncu kimliğiniz kullanılır.</li>
+  <li><strong>Adsız klan kimliği</strong> — klan penceresini ilk açtığınızda Firebase Authentication sizin için adsız bir hesap kimliği oluşturur; ad, e-posta veya şifre istenmez. Sunucu, bir mesajı gerçekten sizin yazdığınızı bununla anlar.</li>
   <li><strong>Kullanıcı kimlikleri</strong> — giriş, liderlik tablosu ve başarımlar için Google Play Games oyuncu kimliğiniz.</li>
   <li><strong>Cihaz bütünlüğü sinyalleri</strong> — Google Play Integrity API, uygulamanın orijinal ve değiştirilmemiş bir kurulumda çalıştığını doğrulamak için Google'a kısa ömürlü bir doğrulama jetonu gönderebilir. Bu yalnızca hile ve kurcalama önleme amaçlıdır ve tarafımızca saklanmaz.</li>
 </ul>
+<p>Sohbette gerçek adınızı, telefonunuzu, adresinizi veya şifrenizi yazmayın. Oyun kaba sözleri, uzun numaraları ve internet adreslerini kendiliğinden gizler, ama her şeyi yakalayamaz. Sizi rahatsız eden oyuncuyu engelleyebilir, mesajını şikâyet edebilirsiniz.</p>
 <p>Gerçek adınızı, e-posta adresinizi, hassas konumunuzu, rehberinizi veya fotoğraflarınızı toplamayız. Kamera, mikrofon veya konum izni istemeyiz.</p>
 
 <h2>Satın Almalar</h2>
@@ -86,7 +90,7 @@
 <ul>
   <li><strong>Unity Ads (Unity Technologies)</strong> — ödüllü reklamlar.</li>
   <li><strong>Google Play Games Services</strong> — giriş, liderlik tablosu, başarımlar.</li>
-  <li><strong>Firebase (Firestore)</strong> — bulut yedekleme, oyun içi skor tablosu, derbi ve pazar.</li>
+  <li><strong>Firebase (Firestore ve Authentication)</strong> — bulut yedekleme, oyun içi skor tablosu, derbi, pazar ve klanlar.</li>
   <li><strong>Google Play Integrity API</strong> — kurcalama önleme doğrulaması.</li>
   <li><strong>GitHub</strong> — güncelleme kontrolü. Oyun, yeni sürüm olup olmadığını öğrenmek için GitHub'dan küçük bir dosya indirir; bu istekte sizinle ilgili bir veri göndermeyiz.</li>
   <li><strong>Google Play Billing</strong> — yalnızca önceki sürümlerdeki satın almalar.</li>
@@ -102,14 +106,14 @@
 <ol>
   <li><a href="mailto:yunusemra6116@gmail.com?subject=Magic%20Match%20—%20Veri%20Silme%20Talebi">yunusemra6116@gmail.com</a> adresine "Magic Match — Veri Silme Talebi" konu başlığıyla e-posta gönderin.</li>
   <li>Kaydınızı bulabilmemiz için oyun içi kullanıcı adınızı, Google Play Games oyuncu adınızı veya oynadığınız cihazı belirtin.</li>
-  <li>Doğrulanmış talebinizden itibaren 30 gün içinde bulut kaydınızı, kullanıcı adınızı, skor ve derbi kayıtlarınızı, pazar ilanlarınızı ve satışlarınızı Firebase veritabanımızdan sileriz. Uygulamayı kaldırdığınızda cihazınızda yerel olarak saklanan tüm veriler anında silinir.</li>
+  <li>Doğrulanmış talebinizden itibaren 30 gün içinde bulut kaydınızı, kullanıcı adınızı, skor ve derbi kayıtlarınızı, pazar ilanlarınızı, satışlarınızı, klan üyeliğinizi ve klan sohbetindeki mesajlarınızı Firebase veritabanımızdan sileriz. Uygulamayı kaldırdığınızda cihazınızda yerel olarak saklanan tüm veriler anında silinir.</li>
 </ol>
 <p>Ayrıntılı adımlar için: <a href="delete-account.html">Hesap ve Veri Silme sayfası</a>.</p>
 </div>
 <p>Not: Google Play Games Services profil verileriniz (oyuncu kimliğiniz, başarımlarınız ve liderlik tablosu geçmişiniz) Google tarafından kendi politikaları çerçevesinde saklanır; bunları Google Hesabı ayarlarınızdan ayrıca yönetebilir veya silebilirsiniz. Unity Ads'in topladığı reklam verilerine biz erişemeyiz; bunlar için <a href="https://unity.com/data-request">Unity'nin veri talebi sayfasını</a> kullanın.</p>
 
 <h2>Çocukların Gizliliği</h2>
-<p>Magic Match, çocuklar dahil kimseden bilerek gerçek ad veya e-posta gibi kişisel bilgi toplamaz. Oyunda sohbet yoktur. Oyuncunun seçtiği kullanıcı adı oyun içi skor tablosunda, derbide ve pazarda diğer oyunculara görünür. Reklamlar yalnızca oyuncu ödül için izlemeyi seçtiğinde gösterilir ve kişiselleştirilmez.</p>
+<p>Magic Match, çocuklar dahil kimseden bilerek gerçek ad veya e-posta gibi kişisel bilgi toplamaz. Oyun 13 yaş ve üzeri içindir. Klan sohbeti yalnız aynı klandaki oyuncular arasındadır; ilk girişte güvenlik kuralları gösterilir, oyuncular engellenebilir ve mesajlar şikâyet edilebilir. Oyuncunun seçtiği kullanıcı adı oyun içi skor tablosunda, derbide, pazarda ve klanlarda diğer oyunculara görünür. Reklamlar yalnızca oyuncu ödül için izlemeyi seçtiğinde gösterilir ve kişiselleştirilmez.</p>
 
 <h2>Politika Değişiklikleri</h2>
 <p>Uygulamanın veri işleme şekli değişirse, değişiklik yürürlüğe girmeden önce bu politika güncellenecek ve mağazadaki Veri Güvenliği formu da buna göre güncellenecektir.</p>
@@ -121,7 +125,7 @@
 
 <header style="border:0;padding-bottom:0;">
   <h1>Privacy Policy — Magic Match</h1>
-  <div class="eff">Effective date: November 17, 2026 · <span class="pkg">com.eyacore.magicmatch</span> · EYA Core</div>
+  <div class="eff">Effective date: December 26, 2026 · <span class="pkg">com.eyacore.magicmatch</span> · EYA Core</div>
 </header>
 
 <p>This privacy policy applies to the <strong>Magic Match</strong> mobile game (package name: <span class="pkg">com.eyacore.magicmatch</span>), developed and published by <strong>EYA Core</strong> ("we", "us"). It explains what data the app collects, how it is used and with whom it is shared, and how you can request deletion of your data.</p>
@@ -130,6 +134,7 @@
 <ul>
   <li>The game contains <strong>rewarded ads</strong>, served by <strong>Unity Ads</strong>. Ads are not personalized.</li>
   <li>Your game progress, the username you choose, and your scores are stored in <strong>Firebase</strong>.</li>
+  <li>Players who want to can join a <strong>clan</strong>. Clan members can write to each other and trade goods; everybody in the clan can read what you write.</li>
   <li><strong>Google Play Games Services</strong> is used for sign-in, leaderboards, and achievements.</li>
   <li>The current version of the game has <strong>no real-money purchases</strong>.</li>
   <li>We do not sell your data.</li>
@@ -154,10 +159,13 @@
   <li><strong>Username</strong> — the nickname you choose in the game. It is visible to other players on the in-game leaderboard, in the derby, and on marketplace listings. We recommend not using your real name.</li>
   <li><strong>Game progress data</strong> — coins, completed levels, stars, high scores, unlocked zones and buildings, farm, shop, and house decorations. It is backed up so your progress can be restored on a new device.</li>
   <li><strong>Score, derby, and marketplace data</strong> — your weekly score, derby points, the listings you post on the marketplace (item, quantity, gold price), and your sales.</li>
+  <li><strong>Clan and chat data</strong> — joining a clan is optional. If you join one, your username, farm level, the time you joined and the time you were last seen are visible to its members. The messages you write in the clan chat and the goods you put on the clan market are also visible to its members only. The name, badge, description and member list of a clan are visible to players who are looking for a clan. Only the last 40 lines of a chat are kept, older ones are deleted automatically; when the last member leaves, the clan is deleted with everything in it. If you report a message, that message is sent to us together with the nickname and ID of its writer and is used for review only.</li>
   <li><strong>Device or other IDs</strong> — a device identifier, or your Google Play Games player ID once you sign in, is used as the key for your cloud save record.</li>
+  <li><strong>Anonymous clan ID</strong> — when you open the clan window for the first time, Firebase Authentication creates an anonymous account ID for you; no name, email or password is asked for. The server uses it to know that a message was really written by you.</li>
   <li><strong>User IDs</strong> — your Google Play Games player ID, used for sign-in, leaderboards, and achievements.</li>
   <li><strong>Device integrity signals</strong> — Google Play's Integrity API may send a short-lived verification token to Google to confirm the app is running on a genuine, unmodified install. This is used for anti-cheat and anti-tampering purposes only and is not stored by us.</li>
 </ul>
+<p>Do not write your real name, phone number, address or password in the chat. The game hides rude words, long numbers and web addresses automatically, but it cannot catch everything. You can block players who bother you and report their messages.</p>
 <p>We do <strong>not</strong> collect your real name, email address, precise location, contacts, or photos. The app does not request camera, microphone, or location permissions.</p>
 
 <h2>Purchases</h2>
@@ -167,7 +175,7 @@
 <ul>
   <li><strong>Unity Ads (Unity Technologies)</strong> — rewarded ads.</li>
   <li><strong>Google Play Games Services</strong> — sign-in, leaderboards, achievements.</li>
-  <li><strong>Firebase (Firestore)</strong> — cloud backup, in-game leaderboard, derby, and marketplace.</li>
+  <li><strong>Firebase (Firestore and Authentication)</strong> — cloud backup, in-game leaderboard, derby, marketplace, and clans.</li>
   <li><strong>Google Play Integrity API</strong> — anti-tampering verification.</li>
   <li><strong>GitHub</strong> — update check. The game downloads a small file from GitHub to find out whether a new version is available; we do not send any data about you with this request.</li>
   <li><strong>Google Play Billing</strong> — purchases in earlier versions only.</li>
@@ -179,18 +187,97 @@
 
 <h2>Account &amp; Data Deletion</h2>
 <div class="note">
-<p>You do not create a separate email or password account with us; your account is your Google Play Games sign-in. To request deletion of your Magic Match data, email <a href="mailto:yunusemra6116@gmail.com?subject=Magic%20Match%20—%20Data%20Deletion%20Request">yunusemra6116@gmail.com</a> with the subject "Magic Match — Data Deletion Request", including your in-game username, your Google Play Games player name, or the device you played on. Within 30 days of a verified request we delete your cloud save, username, score and derby entries, marketplace listings, and sales from our Firebase database. See the <a href="delete-account.html">Account &amp; Data Deletion page</a> for full steps.</p>
+<p>You do not create a separate email or password account with us; your account is your Google Play Games sign-in. To request deletion of your Magic Match data, email <a href="mailto:yunusemra6116@gmail.com?subject=Magic%20Match%20—%20Data%20Deletion%20Request">yunusemra6116@gmail.com</a> with the subject "Magic Match — Data Deletion Request", including your in-game username, your Google Play Games player name, or the device you played on. Within 30 days of a verified request we delete your cloud save, username, score and derby entries, marketplace listings, sales, clan membership, and clan chat messages from our Firebase database. See the <a href="delete-account.html">Account &amp; Data Deletion page</a> for full steps.</p>
 </div>
 <p>Note: Google Play Games Services profile data (your player ID, achievements, and leaderboard history) is retained by Google under its own policies; you can manage or delete it separately through your Google Account settings. We cannot access the ad data collected by Unity Ads; for that data, use <a href="https://unity.com/data-request">Unity's data request page</a>.</p>
 
 <h2>Children's Privacy</h2>
-<p>Magic Match does not knowingly collect personal information such as a real name or email address from anyone, including children. The game has no chat. The username a player chooses is visible to other players on the in-game leaderboard, in the derby, and on the marketplace. Ads are shown only when the player chooses to watch one for a reward, and they are not personalized.</p>
+<p>Magic Match does not knowingly collect personal information such as a real name or email address from anyone, including children. The game is intended for players aged 13 and over. The clan chat is only between players of the same clan; safety rules are shown before it is used for the first time, players can be blocked and messages can be reported. The username a player chooses is visible to other players on the in-game leaderboard, in the derby, on the marketplace, and in clans. Ads are shown only when the player chooses to watch one for a reward, and they are not personalized.</p>
 
 <h2>Changes to This Policy</h2>
 <p>If how the app handles data changes, this policy will be updated here before the change takes effect, and the Data safety form in the store will be updated accordingly.</p>
 
 <h2>Contact</h2>
 <p>For questions about this privacy policy or to request data deletion, email <a href="mailto:yunusemra6116@gmail.com">yunusemra6116@gmail.com</a>.</p>
+
+<hr class="lang-sep">
+
+<header style="border:0;padding-bottom:0;">
+  <h1>Datenschutzerklärung — Magic Match</h1>
+  <div class="eff">Gültig ab: 26. Dezember 2026 · <span class="pkg">com.eyacore.magicmatch</span> · EYA Core</div>
+</header>
+
+<p>Diese Datenschutzerklärung gilt für das Handyspiel <strong>Magic Match</strong> (<span class="pkg">com.eyacore.magicmatch</span>), entwickelt und veröffentlicht von <strong>EYA Core</strong>. Sie erklärt, welche Daten die App sammelt, wofür sie genutzt und an wen sie weitergegeben werden und wie du die Löschung deiner Daten verlangen kannst.</p>
+
+<h2>Kurz gesagt</h2>
+<ul>
+  <li>Im Spiel gibt es <strong>Werbung mit Belohnung</strong> von <strong>Unity Ads</strong>. Die Werbung ist nicht personalisiert.</li>
+  <li>Dein Spielstand, dein gewählter Benutzername und deine Punkte werden in <strong>Firebase</strong> gespeichert.</li>
+  <li>Wer möchte, kann einem <strong>Clan</strong> beitreten. Mitglieder können sich schreiben und Waren handeln; was du schreibst, können alle im Clan lesen.</li>
+  <li>Für Anmeldung, Bestenliste und Erfolge werden die <strong>Google Play-Spieldienste</strong> genutzt.</li>
+  <li>In der aktuellen Version gibt es <strong>keine Käufe mit echtem Geld</strong>.</li>
+  <li>Wir verkaufen deine Daten nicht.</li>
+</ul>
+
+<h2>Werbung</h2>
+<p>Magic Match zeigt nur Werbung mit Belohnung: Ein Werbevideo läuft, wenn du es für eine Belohnung ansehen möchtest (zum Beispiel +500 Münzen, +1 Leben oder +5 Züge). Die Werbung kommt von <strong>Unity Ads</strong>, einem Dienst von Unity Technologies.</p>
+<p>Die Werbung ist nicht personalisiert. Wir senden Unity Ads ein Signal, das verhaltensbezogene Werbung abschaltet; sie wird nach dem Umfeld ausgewählt, nicht nach deinen Interessen.</p>
+<p>Nach eigenen Angaben von Unity sammelt das Unity Ads SDK folgende Daten, um Werbung zu zeigen, zu messen und Betrug zu verhindern:</p>
+<ul>
+  <li>Gerätekennungen (auch die Android-Werbe-ID) und von Unity genutzte Nutzerkennungen,</li>
+  <li>den ungefähren Standort, abgeleitet aus der IP-Adresse,</li>
+  <li>Ansichten und Tipper innerhalb der Werbung (nicht dein Verhalten im Spiel),</li>
+  <li>Diagnosedaten der App (zum Beispiel zur Leistung),</li>
+  <li>Angaben zum Kaufverlauf.</li>
+</ul>
+<p>Unity verarbeitet diese Daten nach eigenen Regeln: <a href="https://unity.com/legal/privacy-policy">Datenschutzerklärung von Unity</a>. Auskunft oder Löschung der Daten bei Unity verlangst du über <a href="https://unity.com/data-request">die Datenanfrage-Seite von Unity</a>. Deine Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen (Google › Werbung).</p>
+
+<h2>Daten, die wir sammeln</h2>
+<p>Diese Daten liegen in unserer Firebase-Datenbank, damit das Spiel funktioniert:</p>
+<ul>
+  <li><strong>Benutzername</strong> — der Spitzname, den du im Spiel wählst. Andere Spieler sehen ihn in der Bestenliste, im Derby und bei Marktangeboten. Bitte verwende nicht deinen echten Namen.</li>
+  <li><strong>Spielstand</strong> — Münzen, geschaffte Level, Sterne, Bestpunkte, freigeschaltete Gebiete und Gebäude, Farm, Laden und Hauseinrichtung. Er wird gesichert, damit du ihn auf einem neuen Gerät wiederherstellen kannst.</li>
+  <li><strong>Punkte-, Derby- und Marktdaten</strong> — deine Wochenpunkte, deine Derbypunkte, deine Marktangebote (Ware, Menge, Goldpreis) und deine Verkäufe.</li>
+  <li><strong>Clan- und Chatdaten</strong> — der Beitritt zu einem Clan ist freiwillig. Trittst du einem bei, sehen die Mitglieder deinen Benutzernamen, deine Hofstufe, wann du beigetreten bist und wann du zuletzt da warst. Auch deine Nachrichten im Clan-Chat und deine Waren auf dem Clan-Markt sehen nur die Mitglieder. Name, Wappen, Beschreibung und Mitgliederliste eines Clans sehen Spieler, die einen Clan suchen. Vom Chat werden nur die letzten 40 Zeilen aufbewahrt, ältere werden automatisch gelöscht; geht das letzte Mitglied, wird der Clan mit allen Einträgen gelöscht. Meldest du eine Nachricht, erhalten wir sie zusammen mit Spitzname und Kennung des Verfassers und nutzen sie nur zur Prüfung.</li>
+  <li><strong>Geräte- oder andere Kennungen</strong> — eine Gerätekennung oder, wenn du angemeldet bist, deine Spieler-ID der Google Play-Spieldienste dient als Schlüssel für deinen gesicherten Spielstand.</li>
+  <li><strong>Anonyme Clan-Kennung</strong> — wenn du das Clan-Fenster zum ersten Mal öffnest, legt Firebase Authentication eine anonyme Kontokennung für dich an; Name, E-Mail oder Passwort werden nicht verlangt. Daran erkennt der Server, dass eine Nachricht wirklich von dir ist.</li>
+  <li><strong>Nutzerkennungen</strong> — deine Spieler-ID der Google Play-Spieldienste für Anmeldung, Bestenliste und Erfolge.</li>
+  <li><strong>Signale zur Geräteintegrität</strong> — die Google Play Integrity API kann ein kurzlebiges Prüftoken an Google senden, um zu bestätigen, dass die App echt und unverändert ist. Das dient nur dem Schutz vor Betrug und wird von uns nicht gespeichert.</li>
+</ul>
+<p>Schreibe im Chat weder deinen echten Namen noch Telefonnummer, Adresse oder Passwörter. Das Spiel verbirgt Schimpfwörter, lange Nummern und Internetadressen automatisch, kann aber nicht alles erkennen. Du kannst störende Spieler blockieren und ihre Nachrichten melden.</p>
+<p>Wir sammeln weder deinen echten Namen noch deine E-Mail-Adresse, deinen genauen Standort, deine Kontakte oder Fotos. Die App verlangt keinen Zugriff auf Kamera, Mikrofon oder Standort.</p>
+
+<h2>Käufe</h2>
+<p>In der aktuellen Version gibt es keine Käufe mit echtem Geld; alles wird mit im Spiel verdientem Gold bezahlt. In früheren Versionen gab es Münzpakete über Google Play. Diese Käufe wurden vollständig von <strong>Google Play Billing</strong> abgewickelt; wir haben nur die Kennung des gekauften Produkts erhalten und deine Zahlungsdaten nie gesehen oder gespeichert.</p>
+
+<h2>Dienste von Dritten</h2>
+<ul>
+  <li><strong>Unity Ads (Unity Technologies)</strong> — Werbung mit Belohnung.</li>
+  <li><strong>Google Play-Spieldienste</strong> — Anmeldung, Bestenliste, Erfolge.</li>
+  <li><strong>Firebase (Firestore und Authentication)</strong> — Sicherung des Spielstands, Bestenliste im Spiel, Derby, Markt und Clans.</li>
+  <li><strong>Google Play Integrity API</strong> — Schutz vor Manipulation.</li>
+  <li><strong>GitHub</strong> — Prüfung auf Updates. Das Spiel lädt eine kleine Datei von GitHub, um zu erfahren, ob es eine neue Version gibt; dabei senden wir keine Daten über dich.</li>
+  <li><strong>Google Play Billing</strong> — nur für Käufe in früheren Versionen.</li>
+</ul>
+<p>Alle Daten werden verschlüsselt übertragen (HTTPS/TLS). Deine Daten in Firebase dienen nur dem Betrieb des Spiels und werden nicht an Werbetreibende weitergegeben.</p>
+
+<h2>Lokale Speicherung</h2>
+<p>Dein Gerät behält außerdem eine lokale Kopie deines Spielstands. Ist die Sicherung nicht erreichbar, läuft das Spiel mit dieser Kopie offline weiter.</p>
+
+<h2>Konto und Daten löschen</h2>
+<div class="note">
+<p>Du legst bei uns kein eigenes Konto mit E-Mail oder Passwort an; dein Konto ist deine Anmeldung bei den Google Play-Spieldiensten. Um deine Magic-Match-Daten löschen zu lassen, schreibe an <a href="mailto:yunusemra6116@gmail.com?subject=Magic%20Match%20—%20Datenlöschung">yunusemra6116@gmail.com</a> mit dem Betreff „Magic Match — Datenlöschung“ und nenne deinen Benutzernamen im Spiel, deinen Namen bei den Google Play-Spieldiensten oder dein Gerät. Innerhalb von 30 Tagen nach einer bestätigten Anfrage löschen wir Spielstand, Benutzername, Punkte- und Derbyeinträge, Marktangebote, Verkäufe, Clan-Mitgliedschaft und deine Nachrichten im Clan-Chat aus unserer Firebase-Datenbank. Alle Schritte stehen auf der <a href="delete-account.html">Seite zur Konto- und Datenlöschung</a>.</p>
+</div>
+<p>Hinweis: Die Profildaten der Google Play-Spieldienste (Spieler-ID, Erfolge, Verlauf der Bestenliste) bewahrt Google nach eigenen Regeln auf; du verwaltest sie in deinem Google-Konto. Auf die Werbedaten von Unity Ads haben wir keinen Zugriff; nutze dafür <a href="https://unity.com/data-request">die Datenanfrage-Seite von Unity</a>.</p>
+
+<h2>Kinder</h2>
+<p>Magic Match sammelt von niemandem wissentlich persönliche Angaben wie echten Namen oder E-Mail-Adresse, auch nicht von Kindern. Das Spiel ist für Personen ab 13 Jahren gedacht. Den Clan-Chat gibt es nur zwischen Mitgliedern desselben Clans; vor der ersten Nutzung werden Sicherheitsregeln gezeigt, Spieler können blockiert und Nachrichten gemeldet werden. Der gewählte Benutzername ist in der Bestenliste, im Derby, auf dem Markt und in Clans für andere sichtbar. Werbung läuft nur, wenn der Spieler sie für eine Belohnung ansehen möchte, und ist nicht personalisiert.</p>
+
+<h2>Änderungen</h2>
+<p>Ändert sich, wie die App mit Daten umgeht, wird diese Erklärung vorher aktualisiert, ebenso das Formular zur Datensicherheit im Store.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen zu dieser Erklärung oder Löschanfragen: <a href="mailto:yunusemra6116@gmail.com">yunusemra6116@gmail.com</a>.</p>
 
 <footer>© 2026 EYA Core · Magic Match</footer>
 
